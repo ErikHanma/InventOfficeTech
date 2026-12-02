@@ -3,7 +3,7 @@
 from dataclasses import dataclass
 from datetime import date
 
-CATEGORIES = ("Компьютеры",)
+CATEGORIES = ("Компьютеры", "Мониторы")
 
 
 @dataclass(frozen=True)
